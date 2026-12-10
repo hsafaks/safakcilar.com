@@ -6,7 +6,7 @@
 <title>Hasan ŞAFAKÇILAR | SMMM &amp; Bağımsız Denetçi | 2026 Güncel Pratik Bilgiler</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="shortcut icon" href="favicon.svg">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
@@ -192,6 +192,14 @@ nav { background: var(--navy); position: sticky; top: 0; z-index: 200; border-bo
 .contact-cta:hover { background: var(--green2); }
 .footer-bar { background: var(--navy2); border-top: 1px solid var(--border); padding: 14px 28px; text-align: center; }
 .footer-bar p { font-size: 11.5px; color: rgba(255,255,255,0.3); }
+.footer-legal { margin-top: 8px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; font-size: 12px; }
+.footer-legal a { color: rgba(255,255,255,0.72); text-decoration: none; }
+.footer-legal a:hover { color: var(--gold2); text-decoration: underline; }
+.footer-legal a:focus-visible { outline: 2px solid var(--gold2); outline-offset: 2px; }
+.footer-legal span { color: rgba(255,255,255,0.3); }
+.contact-kvkk-note { margin-top: 10px !important; font-size: 12px !important; color: rgba(255,255,255,0.55) !important; line-height: 1.5 !important; }
+.contact-kvkk-note a { color: var(--gold2); text-decoration: underline; }
+.contact-kvkk-note a:focus-visible { outline: 2px solid var(--gold2); outline-offset: 2px; }
 
 @media (max-width: 860px) {
   .cards-grid { grid-template-columns: 1fr 1fr; }
@@ -424,7 +432,8 @@ nav { background: var(--navy); position: sticky; top: 0; z-index: 200; border-bo
         <p>📍 Fevzi Çakmak Mh. Medcezir Sok. No: 8/109<br>Karatay / KONYA</p>
         <p style="margin-top:10px">📞 0 (505) 310 91 28</p>
         <p style="margin-top:6px">✉️ hasan@safakcilar.com</p>
-        <a href="https://wa.me/905053109128" target="_blank" class="contact-cta">📱 WhatsApp'tan Yazın</a>
+        <a href="https://wa.me/905053109128" target="_blank" rel="noopener noreferrer" class="contact-cta">📱 WhatsApp'tan Yazın</a>
+        <p class="contact-kvkk-note">İletişime geçmeden önce <a href="kvkk.html">KVKK Aydınlatma Metni</a>'ni inceleyebilirsiniz.</p>
       </div>
       <div class="contact-col">
         <h3>Çalışma Saatleri</h3>
@@ -449,6 +458,11 @@ nav { background: var(--navy); position: sticky; top: 0; z-index: 200; border-bo
 
 <div class="footer-bar">
   <p>© 2026 Hasan Şafakçılar | SMMM &amp; Bağımsız Denetçi — Tüm Hakları Saklıdır. | Konya Mali Müşavirlik &amp; Bağımsız Denetim</p>
+  <div class="footer-legal">
+    <a href="kvkk.html">KVKK Aydınlatma Metni</a>
+    <span aria-hidden="true">·</span>
+    <a href="kvkk.html#cerez">Çerez Politikası</a>
+  </div>
 </div>
 
 <!-- PRATİK BİLGİ DETAY MODAL -->

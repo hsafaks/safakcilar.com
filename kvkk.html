@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KVKK Aydınlatma Metni ve Çerez Politikası | Hasan ŞAFAKÇILAR</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="shortcut icon" href="favicon.svg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --navy: #0D2137;
+  --navy2: #163352;
+  --gold: #B8952A;
+  --gold2: #D4AF50;
+  --cream: #F6F3EC;
+  --cream2: #EDE8DC;
+  --white: #FFFFFF;
+  --text: #1C2B3A;
+  --muted: #5E6E82;
+  --border: rgba(184,149,42,0.18);
+  --green: #1A7A4A;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--gold2);
+  outline-offset: 2px;
+}
+.container { max-width: 960px; margin: 0 auto; padding: 0 28px; width: 100%; }
+
+nav {
+  background: var(--navy);
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  border-bottom: 2px solid var(--gold);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+}
+.mm-logo-svg { flex-shrink: 0; width: 48px; height: 48px; border-radius: 4px; }
+.logo-text { display: flex; flex-direction: column; }
+.logo-name {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+}
+.logo-sub {
+  font-size: 11px;
+  color: var(--gold2);
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-top: 3px;
+}
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--white);
+  background: rgba(184,149,42,0.16);
+  border: 1px solid rgba(212,175,80,0.45);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+.back-link:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy);
+}
+
+.page-header {
+  background: var(--navy);
+  color: var(--white);
+  padding: 42px 0 36px;
+  border-bottom: 1px solid var(--border);
+}
+.page-eyebrow {
+  font-size: 12px;
+  color: var(--gold2);
+  font-weight: 600;
+  margin-bottom: 10px;
+  display: block;
+}
+.page-header h1 {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+.page-meta {
+  font-size: 13.5px;
+  color: rgba(255,255,255,0.72);
+}
+
+main {
+  flex: 1;
+  padding: 36px 0 56px;
+}
+.legal-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 36px 40px;
+  box-shadow: 0 4px 20px rgba(13,33,55,0.06);
+}
+.legal-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.legal-nav a {
+  font-size: 13px;
+  color: var(--navy);
+  background: var(--cream);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.legal-nav a:hover {
+  background: var(--cream2);
+  border-color: var(--gold);
+}
+.legal-section {
+  padding-top: 22px;
+  margin-top: 22px;
+  border-top: 1px solid rgba(184,149,42,0.14);
+}
+.legal-section:first-of-type {
+  padding-top: 0;
+  margin-top: 0;
+  border-top: none;
+}
+.legal-section h2 {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 18px;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+.legal-section p {
+  font-size: 14.5px;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+.legal-section p:last-child { margin-bottom: 0; }
+.legal-section ul {
+  margin: 8px 0 12px 20px;
+  display: grid;
+  gap: 6px;
+}
+.legal-section li {
+  font-size: 14.5px;
+  color: var(--text);
+}
+.legal-section a {
+  color: var(--navy2);
+  font-weight: 500;
+}
+.controller-box {
+  background: var(--cream);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 6px 6px 0;
+  padding: 16px 20px;
+  margin-top: 12px;
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+.legal-updated {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footer-bar {
+  background: var(--navy2);
+  border-top: 1px solid var(--border);
+  padding: 16px 28px;
+  text-align: center;
+}
+.footer-bar p { font-size: 12px; color: rgba(255,255,255,0.62); }
+.footer-legal {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+.footer-legal a {
+  color: rgba(255,255,255,0.78);
+  text-decoration: none;
+}
+.footer-legal a:hover {
+  color: var(--gold2);
+  text-decoration: underline;
+}
+.footer-legal span { color: rgba(255,255,255,0.35); }
+
+@media (max-width: 640px) {
+  .nav-inner { padding: 12px 18px; }
+  .container { padding: 0 18px; }
+  .legal-card { padding: 24px 20px; }
+  .page-header h1 { font-size: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .back-link, .legal-nav a { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="logo-area" href="index.html">
+      <svg class="mm-logo-svg" viewBox="0 0 100 100" width="48" height="48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="100" height="100" rx="3" fill="#11296B"/>
+        <rect x="7" y="7" width="86" height="86" rx="1.5" fill="none" stroke="#FFFFFF" stroke-width="3.2"/>
+        <text x="14" y="80" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="68" font-weight="900" fill="#FFFFFF">M</text>
+        <text x="67" y="38" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="27" font-weight="900" fill="#FFFFFF">m</text>
+      </svg>
+      <div class="logo-text">
+        <span class="logo-name">HASAN ŞAFAKÇILAR</span>
+        <span class="logo-sub">SMMM &amp; Bağımsız Denetçi</span>
+      </div>
+    </a>
+    <a class="back-link" href="index.html">&larr; Ana Sayfaya Dön</a>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <span class="page-eyebrow">6698 Sayılı Kişisel Verilerin Korunması Kanunu</span>
+    <h1>KVKK Aydınlatma Metni ve Çerez Politikası</h1>
+    <p class="page-meta">www.safakcilar.com internet sitesi ziyaretçileri ve iletişim kanallarımız için bilgilendirme</p>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <article class="legal-card">
+      <div class="legal-nav" aria-label="Sayfa içi bölümler">
+        <a href="#veri-sorumlusu">1. Veri Sorumlusu</a>
+        <a href="#toplanan-veriler">2. İşlenen Veriler</a>
+        <a href="#isleme-amaclari">3. Amaç ve Hukuki Sebep</a>
+        <a href="#cerez">4. Çerez Politikası</a>
+        <a href="#aktarim">5. Veri Aktarımı</a>
+        <a href="#haklar">6. Haklarınız ve Başvuru</a>
+      </div>
+
+      <section class="legal-section" id="veri-sorumlusu">
+        <h2>1. Veri Sorumlusu</h2>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) uyarınca, kişisel verileriniz veri sorumlusu sıfatıyla aşağıda bilgileri yer alan Hasan Şafakçılar tarafından aşağıda açıklanan kapsamda işlenebilecektir.</p>
+        <div class="controller-box">
+          <div><strong>Veri Sorumlusu:</strong> Hasan Şafakçılar (Serbest Muhasebeci Mali Müşavir &amp; Bağımsız Denetçi)</div>
+          <div><strong>Adres:</strong> Fevzi Çakmak Mh. Medcezir Sok. No: 8/109, Karatay / KONYA</div>
+          <div><strong>E-posta:</strong> <a href="mailto:hasan@safakcilar.com">hasan@safakcilar.com</a></div>
+          <div><strong>Telefon:</strong> <a href="tel:+905053109128">0 (505) 310 91 28</a></div>
+        </div>
+      </section>
+
+      <section class="legal-section" id="toplanan-veriler">
+        <h2>2. İşlenen Kişisel Veriler ve Toplama Yöntemi</h2>
+        <p><strong>www.safakcilar.com</strong> internet sitesi bilgilendirme amaçlı statik bir web sitesidir. Sitemizde herhangi bir üyelik sistemi, bülten aboneliği veya ziyaretçi bilgisi toplayan iletişim formu bulunmamaktadır.</p>
+        <ul>
+          <li><strong>İletişim Kanalları Aracılığıyla Paylaşılan Veriler:</strong> Ziyaretçinin kendi iradesiyle telefon, e-posta (<a href="mailto:hasan@safakcilar.com">hasan@safakcilar.com</a>) veya harici WhatsApp bağlantısı üzerinden iletişime geçmesi halinde paylaştığı ad-soyad, telefon numarası, e-posta adresi ve talep/mesaj içeriği.</li>
+          <li><strong>Teknik Erişim Kayıtları:</strong> Siteye erişim sırasında barındırma ve güvenlik altyapısı (GitHub Pages / Cloudflare) katmanında 5651 sayılı Kanun ve bilgi güvenliği amaçlarıyla işlenebilen IP adresi, erişim tarih-saati, tarayıcı bilgisi ve talep edilen sayfa kayıtları.</li>
+        </ul>
+      </section>
+
+      <section class="legal-section" id="isleme-amaclari">
+        <h2>3. Kişisel Verilerin İşlenme Amaçları ve Hukuki Sebepleri</h2>
+        <p>Elde edilen kişisel veriler, KVKK’nın 5. maddesinde belirtilen hukuki sebeplere dayanılarak aşağıdaki amaçlarla işlenir:</p>
+        <ul>
+          <li><strong>Mesleki Bilgilendirme ve Taleplerin Yanıtlanması (KVKK md. 5/2-c):</strong> Bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması kapsamında iletişim taleplerinizin yanıtlanması ve danışmanlık süreçlerinin yürütülmesi.</li>
+          <li><strong>Hukuki Yükümlülüklerin Yerine Getirilmesi (KVKK md. 5/2-ç):</strong> 3568 sayılı SMMM ve YMM Kanunu, Vergi Usul Kanunu ve 5651 sayılı Kanun başta olmak üzere yürürlükteki mevzuattan kaynaklanan yükümlülüklerin yerine getirilmesi.</li>
+          <li><strong>Bilgi Güvenliği ve Meşru Menfaat (KVKK md. 5/2-f):</strong> İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla, sitenin güvenliğinin sağlanması, kötüye kullanımın ve siber saldırıların önlenmesi.</li>
+        </ul>
+        <p>Sitemiz üzerinden ticari elektronik ileti veya reklam/pazarlama amacıyla açık rıza olmaksızın herhangi bir kişisel veri işlenmemektedir.</p>
+      </section>
+
+      <section class="legal-section" id="cerez">
+        <h2>4. Çerez ve İzleme Politikası</h2>
+        <p><strong>www.safakcilar.com</strong> üzerinde ziyaretçi davranışı izleyen veya reklam verimliliği ölçen herhangi bir üçüncü parti analitik, pazarlama veya profilleme çerezi (Google Analytics, Google Tag Manager, Meta Pixel, Hotjar vb.) <strong>kullanılmamaktadır</strong>.</p>
+        <ul>
+          <li><strong>Yerel Yazı Tipleri:</strong> Sitede kullanılan yazı tipleri harici font sunucularından değil, doğrudan kendi alan adımız altından yerel olarak sunulmaktadır.</li>
+          <li><strong>Zorunlu Altyapı Mekanizmaları:</strong> Site trafiğinin korunması, DDoS saldırılarının engellenmesi ve güvenli HTTPS erişiminin sağlanması için altyapı/CDN sağlayıcısı (Cloudflare / GitHub Pages) tarafından yalnızca teknik güvenlik ve hizmet sürekliliği açısından zorunlu teknik mekanizmalar çalışabilir.</li>
+          <li><strong>Harici Bağlantılar:</strong> Sitede yer alan WhatsApp veya Resmi Gazete dış bağlantılarına tıklanması halinde, ilgili üçüncü taraf platformların kendi gizlilik ve çerez politikaları geçerli olur.</li>
+        </ul>
+      </section>
+
+      <section class="legal-section" id="aktarim">
+        <h2>5. Kişisel Verilerin Aktarılması (KVKK md. 8 ve 9)</h2>
+        <p>Kişisel verileriniz reklam, pazarlama veya ticari amaçlarla üçüncü kişi ya da kurumlara aktarılmaz. Verileriniz yalnızca kanunen yetkili kamu kurum ve kuruluşlarının (Gelir İdaresi Başkanlığı, SGK, KGK, adli ve idari merciler) mevzuat kapsamındaki talepleri doğrultusunda paylaşılabilir.</p>
+        <p>Ziyaretçinin kendi tercihiyle harici WhatsApp bağlantısı üzerinden iletişime geçmesi durumunda, mesaj içerikleri ve iletişim bilgileri ilgili platformun kendi altyapısı üzerinden iletilir.</p>
+      </section>
+
+      <section class="legal-section" id="haklar">
+        <h2>6. İlgili Kişinin Hakları (KVKK md. 11) ve Başvuru Usulü</h2>
+        <p>KVKK’nın 11. maddesi uyarınca veri sorumlusuna başvurarak aşağıdaki haklarınızı kullanabilirsiniz:</p>
+        <ul>
+          <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme ve işlenmişse buna ilişkin bilgi talep etme,</li>
+          <li>İşlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+          <li>Yurt içinde veya yurt dışında kişisel verilerin aktarıldığı üçüncü kişileri bilme,</li>
+          <li>Kişisel verilerin eksik veya yanlış işlenmiş olması hâlinde bunların düzeltilmesini isteme,</li>
+          <li>KVKK’nın 7. maddesinde öngörülen şartlar çerçevesinde kişisel verilerin silinmesini veya yok edilmesini isteme ve yapılan işlemlerin verilerin aktarıldığı üçüncü kişilere bildirilmesini talep etme,</li>
+          <li>İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme ve kanuna aykırı işleme sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme.</li>
+        </ul>
+        <p>Haklarınıza ilişkin taleplerinizi, <em>Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ</em> uyarınca kimliğinizi tevsik edici belgelerle birlikte ıslak imzalı olarak <strong>Fevzi Çakmak Mh. Medcezir Sok. No: 8/109, Karatay / KONYA</strong> adresine yazılı olarak veya kayıtlı elektronik posta (KEP), güvenli elektronik imza, mobil imza ya da sistemimizde kayıtlı e-posta adresiniz üzerinden <a href="mailto:hasan@safakcilar.com">hasan@safakcilar.com</a> adresine iletebilirsiniz.</p>
+        <p>Başvurularınız, talebin niteliğine göre en kısa sürede ve en geç otuz (30) gün içinde ücretsiz olarak sonuçlandırılır; işlemin ayrıca bir maliyet gerektirmesi hâlinde Kişisel Verileri Koruma Kurulu tarafından belirlenen tarife üzerinden ücret talep edilebilir.</p>
+      </section>
+
+      <div class="legal-updated">
+        <span>Güncelleme Tarihi: 10 Aralık 2026</span>
+        <a href="index.html">Ana Sayfaya Dön</a>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="footer-bar">
+  <p>&copy; 2026 Hasan Şafakçılar | SMMM &amp; Bağımsız Denetçi — Tüm Hakları Saklıdır. | Konya Mali Müşavirlik &amp; Bağımsız Denetim</p>
+  <div class="footer-legal">
+    <a href="kvkk.html">KVKK Aydınlatma Metni</a>
+    <span aria-hidden="true">&middot;</span>
+    <a href="kvkk.html#cerez">Çerez Politikası</a>
+    <span aria-hidden="true">&middot;</span>
+    <a href="index.html#iletisim">İletişim</a>
+  </div>
+</footer>
+
+</body>
+</html>
